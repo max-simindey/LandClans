@@ -1,0 +1,8 @@
+name: "LandsClans"
+version: "3.0"
+main: ru.landsproject.clan.LandsClans
+api-version: 1.13
+depend:
+  - PlaceholderAPI
+  - Vault
+  - ProtocolLib

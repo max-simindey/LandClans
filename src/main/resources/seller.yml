@@ -1,0 +1,35 @@
+title: "Клановый скупщик"
+items:
+  item1:
+    material: DIAMOND
+    name: "Алмаз"
+    give: 15
+    lore:
+      - "+15XP"
+  item2:
+    material: GUNPOWDER
+    name: "Порох"
+    give: 15
+    lore:
+      - "+15XP"
+  item3:
+    material: ENCHANTED_GOLDEN_APPLE
+    name: "Яблоко"
+    give: 15
+    lore:
+      - "+15XP"
+  item4:
+    material: NETHER_STAR
+    name: "Звезда"
+    give: 15
+    lore:
+      - "+15XP"
+  item5:
+    material: BLAZE_ROD
+    name: "Стержень"
+    give: 15
+    lore:
+      - "+15XP"
+messages:
+  absentItem: "Недостаточно предметов!"
+  success: "Вы продали <name> и получили <size> XP"

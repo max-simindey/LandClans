@@ -1,0 +1,22 @@
+# Gradle
+.gradle/
+build/
+
+# Артефакты сборки и дистрибутив
+dest/
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+out/
+.vscode/
+
+# Операционная система
+.DS_Store
+Thumbs.db
+
+# Декомпилированные сторонние исходники, не участвующие в сборке
+/com/
+/org/

@@ -1,0 +1,140 @@
+messages:
+  prefix: "&f(&d!&f) "
+  noPermission: "Вас не дозволено использовать эту команду!"
+  offline: "Игрок <player> оффлайн!"
+  money: "Баланс клана: &5<size>"
+  cooldown:
+    members: "Подождите время перед кликом"
+    command: "Подождите время перед командой"
+  placeholder: "&cНет"
+  SHOW_MONEY: "Смотреть баланс"
+  WITHDRAW_MONEY: "Снимать баланс"
+  INVEST_MONEY: "Пополнять баланс"
+  INVITE_PLAYERS: "Приглашать игроков"
+  KICK_PLAYERS: "Выгонять игроков"
+  PVP_TOGGLE: "Изменять режим пвп"
+  CLAN_RENAME: "Переименовывать клан"
+  CLAN_SETHOME: "Устанавливать дома"
+  CLAN_DELHOME: "Удалять клановые дома"
+  CLAN_GLOW: "Управлять цветом клана"
+  USE_STORAGE: "Использовать хранилище"
+  EDIT_PERMISSIONS: "Изменять права"
+  ALL: "Все права"
+  absentArguments: "Недостаточно аргументов!"
+  top: |-
+    &c[!] &fТОП по Уровню &cКланов&f:
+     &a① &c[&f%landsclans_topBalance_clan_1%&c]&f, лидер: &c%landsclans_topBalance_player_1%&f, &3%landsclans_topBalance_size_1% XP
+     &e② &c[&f%landsclans_topBalance_clan_2%&c]&f, лидер: &c%landsclans_topBalance_player_2%&f, &3%landsclans_topBalance_size_2% XP
+     &6③ &c[&f%landsclans_topBalance_clan_3%&c]&f, лидер: &c%landsclans_topBalance_player_3%&f, &3%landsclans_topBalance_size_3% XP
+     &c④ &c[&f%landsclans_topBalance_clan_4%&c]&f, лидер: &c%landsclans_topBalance_player_4%&f, &3%landsclans_topBalance_size_4% XP
+     &c⑤ &c[&f%landsclans_topBalance_clan_5%&c]&f, лидер: &c%landsclans_topBalance_player_5%&f, &3%landsclans_topBalance_size_5% XP
+     &c⑥ &c[&f%landsclans_topBalance_clan_6%&c]&f, лидер: &c%landsclans_topBalance_player_6%&f, &3%landsclans_topBalance_size_6% XP
+     &c⑦ &c[&f%landsclans_topBalance_clan_7%&c]&f, лидер: &c%landsclans_topBalance_player_7%&f, &3%landsclans_topBalance_size_7% XP
+     &c⑧ &c[&f%landsclans_topBalance_clan_8%&c]&f, лидер: &c%landsclans_topBalance_player_8%&f, &3%landsclans_topBalance_size_8% XP
+     &c⑨ &c[&f%landsclans_topBalance_clan_9%&c]&f, лидер: &c%landsclans_topBalance_player_9%&f, &3%landsclans_topBalance_size_9% XP
+     &c⑩ &c[&f%landsclans_topBalance_clan_10%&c]&f, лидер: &c%landsclans_topBalance_player_10%&f, &3%landsclans_topBalance_size_10% XP
+  lore:
+    - "&7&l------------------------"
+    - " &fПКМ &7- Листать вниз"
+    - " &fЛКМ  &7- Менять значение"
+    - "&7&l------------------------"
+  colors:
+    - "Возможные цветовые кода:"
+    - "- "
+  reward:
+    notifyAll: "Клановый уровень увеличен! (<size>)"
+  prefixPlayer:
+    non: "Игрок не в клане"
+    renamed: "Вы сменили префикс игроку <player> на <name>"
+  delhome:
+    absentHome: "Такого дома не существует!"
+    success: "Вы успешно удалили дом <name>"
+  home:
+    absentHome: "Такого дома не существует!"
+    success: "Вы успешно телепортированы в дом <name>"
+  sethome:
+    already: "Такой дом уже существует!"
+    success: "Вы успешно создали дом <name>"
+    limit: "Вы превышаете лимит"
+  rename:
+    maxLength: "Вы превысили лимит клана в <size> символов!"
+    notifyAll: "Игрок <player>, изменил название клана на <name>"
+    absentColor: "У вас нет возможности использовать цвет: [<color>]"
+  pvp:
+    enable: "&aВключено"
+    disable: "&cВыключено"
+    notifyAll: "Игрок <player> сменил пвп режим на: <state>"
+  glow:
+    enable: "&aВключено"
+    disable: "&cВыключено"
+    notifyAll: "Игрок <player> сменил режим свечения на: <state>"
+    change: "Игрок <player> сменил цвет подсветки на <color>"
+  withdraw:
+    absentMoney: "В клане не достаточно монет для снятия"
+    withdrawed: "Вы забрали из баланса клана: <size>"
+    notifyAll: "Игрок <player>, забрал <size> монет из клана!"
+  invest:
+    absentMoney: "У вас недостаточно средств, так как вы ввели сумму более чем у вас на балансе"
+    invested: "Вы внесли в баланс клана: <size>"
+    notifyAll: "Игрок <player>, внес <size> монет в клан!"
+  kick:
+    success: "Вы успешно выгнали игрока <player> из клана"
+    non: "Игрок не в вашем клане"
+    owner: "Игрок владелец!"
+  leave:
+    owner: "Вы не можете выйти из клана, так как вы владелец! Напишите /clan disband для удаления клана"
+    success: "Вы вышли из клана"
+    notifyAll: "Игрок <player> вышел из клана!"
+  create:
+    matches: "При создании клана запрещено указывать хуйню!"
+    color: "При создании клана запрещено указывать цвет!"
+    absentMoney: "Для создания клана необходимо &51000 &fмонет!"
+    minLength: "Для создания клана, нужно ввести имя не менее &54 символов"
+    maxLength: "Для создания клана, нужно ввести имя не более &516 символов"
+    success: "Вы успешно создали клан: <name>"
+    already: "Такой же клан уже существует"
+  disband:
+    success: "Вы успешно распустили клан: <name>"
+    noOwner: "Вы не владелец клана!"
+    disbanded: "Владелец клана решил распустить клан: <name>"
+  invite:
+    nonInvite: "Вы не расматриваете приглашения"
+    limitMembers: "Вы превышаете лимит участников! (<size>)"
+    alreadyInvite: "Игрок уже рассматривает приглашение!"
+    alreadyInClan: "Игрок <player> уже находится в другом клане!"
+    notifyAll: "Игрок <player> принял приглашение в клан!"
+    success: "Вы успешно отправили запрос на вход в клан игроку <player>"
+    successAccept: "Вы приняли приглашение в клан!"
+    successCancel: "Вы отказались от приглашения приглашение в клан!"
+    canceled: "Игрок <player> отказался от приглашения в ваш клан!"
+    text: |-
+      Вам отправили приглосителное сообщение о входе в клан!
+      Для принятия напишите: &a/clan accept
+      Для отказа напишите: &c/clan cancel
+  help:
+    text: "Помощь по &9Кланам:"
+    item: "&c<number>. /clan <command><addonName> &f- <description>"
+settings:
+  maxMembersDefault: 3
+  maxMoneyDefault: 100000
+  maxHomesDefault: 0
+  create:
+    minPrice: 1000
+    minLength: 4
+    maxLength: 16
+interface:
+  storage:
+    title: "Клан: Хранилище"
+  main:
+    title: "&d&l* &7&lКлан: <name>"
+  members:
+    title: "&d&l* &7&lКлан: <name>"
+database:
+  type: H2
+  parameters: "?autoReconnect=true&initialTimeout=1&useSSL=false"
+  address: "localhost"
+  port: 3306
+  password: ""
+  user: "root"
+  database: "LandsClans"
+absent: "&cОтсутствует"
